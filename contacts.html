@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Контакты</h1>
+
+    <nav>
+        <ul class="nav-list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="contacts-page">
+
+    <!-- Информационная карточка -->
+    <section class="contact-card">
+        <h2>Информация обо мне</h2>
+
+        <p><strong>ФИО:</strong> Буслаев Матвей</p>
+        <p><strong>Email:</strong> cyberpunk2077@mail.ru</p>
+        <p><strong>Специализация:</strong> Веб-разработка</p>
+        <p><strong>Город:</strong> Москва</p>
+
+        <div class="social-links">
+            <h3>Социальные сети</h3>
+
+            <a href="#">Telegram</a>
+            <a href="#">VK</a>
+            <a href="#">Discord</a>
+        </div>
+    </section>
+
+    <!-- Форма -->
+    <section class="feedback-form-container">
+        <h2>Обратная связь</h2>
+
+        <form class="feedback-form">
+
+            <div class="form-group required-field">
+                <label for="name">Имя</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Введите имя"
+                    required
+                >
+            </div>
+
+            <div class="form-group required-field">
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Введите email"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="topic">Тема сообщения</label>
+
+                <select id="topic" name="topic">
+                    <option>Вопрос по сайту</option>
+                    <option>Сотрудничество</option>
+                    <option>Техническая проблема</option>
+                    <option>Другое</option>
+                </select>
+            </div>
+
+            <div class="form-group required-field">
+                <label for="message">Сообщение</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Введите сообщение"
+                    required
+                ></textarea>
+            </div>
+
+            <div class="checkbox-group">
+                <input
+                    type="checkbox"
+                    id="agree"
+                    required
+                >
+
+                <label for="agree">
+                    Согласен на обработку персональных данных
+                </label>
+            </div>
+
+            <button type="submit" class="submit-btn">
+                Отправить
+            </button>
+
+        </form>
+    </section>
+
+    <!-- Дополнительный блок -->
+    <section class="info-block">
+        <h2>Дополнительная информация</h2>
+
+        <div class="work-hours">
+            <h3>График работы</h3>
+            <p>Пн–Пт: 10:00–18:00</p>
+            <p>Сб–Вс: выходной</p>
+        </div>
+
+        <div class="faq">
+            <h3>FAQ</h3>
+
+            <p><strong>Как быстро приходит ответ?</strong><br>
+                Обычно в течение 24 часов.
+            </p>
+
+            <p><strong>Как связаться быстрее?</strong><br>
+                Через Telegram или email.
+            </p>
+        </div>
+
+        <div class="contact-guide">
+            <h3>Инструкция по связи</h3>
+
+            <p>
+                Для обратной связи заполните форму,
+                укажите тему обращения и дождитесь ответа.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p class="foot">
+        © Буслаев Матвей, студент 1 курса, 2026
+    </p>
+</footer>
+
+</body>
+</html>
